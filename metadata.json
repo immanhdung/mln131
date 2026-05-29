@@ -1,0 +1,6 @@
+{
+  "name": "Liên minh giai cấp",
+  "description": "Website học thuật cao cấp về chuyên đề Liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội môn Chủ nghĩa xã hội khoa học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

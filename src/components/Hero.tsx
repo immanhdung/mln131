@@ -148,14 +148,12 @@ export default function Hero({ onExplore, onSecondAction }: HeroProps) {
           transition={{ delay: 2 }}
           onClick={onExplore}
         >
-          <span className="text-[10px] font-mono uppercase tracking-widest text-gold-soft mb-1">
-            Kéo xuống học tập
-          </span>
+          
           <motion.div
             animate={{ y: [0, 8, 0] }}
             transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
           >
-            <ArrowDown className="w-4 h-4 text-gold-bright" />
+            
           </motion.div>
         </motion.div>
 

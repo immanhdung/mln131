@@ -69,9 +69,9 @@ export default function QuotesCarousel() {
                 <Quote className="w-16 h-16 transform -scale-x-100 stroke-[1.5px]" />
               </div>
 
-              {/* Quote content box formatted inside Playfair Display serif */}
+              {/* Quote content box formatted inside simple, highly legible font-sans */}
               <div className="relative z-10 text-center flex flex-col justify-center items-center min-h-[140px]">
-                <blockquote className="font-serif italic text-white text-base sm:text-xl lg:text-xl leading-relaxed mb-6 block text-gold-cream/95">
+                <blockquote className="font-sans text-white text-base sm:text-lg lg:text-xl leading-relaxed mb-6 block text-gold-cream/95 font-medium">
                   “{activeQuote.text}”
                 </blockquote>
 

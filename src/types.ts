@@ -22,7 +22,6 @@ export interface PoliticalBlock {
 export interface EconomicPoint {
   id: string;
   title: string;
-  percentage: number;
   description: string;
   details: string[];
 }
@@ -118,7 +117,6 @@ export const ECONOMIC_DATA: EconomicPoint[] = [
   {
     id: "decisive-factor",
     title: "Nhân tố quyết định thắng lợi",
-    percentage: 95,
     description: "Liên minh kinh tế là nội dung quan trọng nhất, mang tính quyết định bền vững đối với thắng lợi của chủ nghĩa xã hội. Nó đáp ứng trực tiếp lợi ích thiết thực của các giai cấp.",
     details: [
       "Sản xuất vật chất là gốc rễ của sự tồn tại và phát triển xã hội",
@@ -129,7 +127,6 @@ export const ECONOMIC_DATA: EconomicPoint[] = [
   {
     id: "eco-integration",
     title: "Liên kết lĩnh vực & Cơ cấu cơ bản",
-    percentage: 88,
     description: "Gắn kết chặt chẽ nông nghiệp, công nghiệp, dịch vụ và khoa học công nghệ vào một thể thống nhất, bẻ gãy mọi sự chia cắt cục bộ giữa thành thị và nông thôn.",
     details: [
       "Công nghiệp cung cấp tư liệu sản xuất và hàng tiêu dùng cho nông thôn",
@@ -140,7 +137,6 @@ export const ECONOMIC_DATA: EconomicPoint[] = [
   {
     id: "modernization",
     title: "Công nghiệp hóa & Công nghệ nghệ thuât",
-    percentage: 90,
     description: "Chuyển từ sản xuất nhỏ lên sản xuất lớn hiện đại dựa trên công nghiệp hóa, hiện đại hóa và ứng dụng sâu rộng thành tựu khoa học kỹ thuật số.",
     details: [
       "Giai cấp công nhân lãnh đạo phát triển lực lượng sản xuất tiên tiến",
@@ -151,7 +147,6 @@ export const ECONOMIC_DATA: EconomicPoint[] = [
   {
     id: "interest-relations",
     title: "Quan hệ lợi ích & Giải quyết mâu thuẫn",
-    percentage: 85,
     description: "Giải quyết mâu thuẫn về lợi ích thông qua chính sách kinh tế hợp lý, công bằng, hài hòa giữa nhà nước - tập thể - cá nhân và công nhân - nông dân - trí thức.",
     details: [
       "Hài hòa lợi ích là động lực trực tiếp thúc đẩy phát triển kinh tế",

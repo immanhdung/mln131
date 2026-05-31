@@ -71,7 +71,7 @@ export default function EconomicPerspective() {
           </p>
         </div>
 
-        {/* Bento Grid layout with Stats */}
+        {/* Bento Grid layout without percentages */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16" id="economic-bento">
           {ECONOMIC_DATA.map((item, idx) => (
             <motion.div
@@ -85,18 +85,12 @@ export default function EconomicPerspective() {
               onMouseLeave={() => setHoveredCard(null)}
               className="glass-panel glass-panel-hover p-6 sm:p-8 rounded-2xl relative flex flex-col justify-between"
             >
-              {/* Card top banner with rating bar */}
+              {/* Card top banner with icon */}
               <div>
                 <div className="flex items-center justify-between mb-4">
                   {/* Aspect Icon */}
                   <div className="w-9 h-9 rounded-lg bg-burgundy-900/60 border border-gold-bright/20 flex items-center justify-center text-gold-bright shadow-sm">
                     {getMetricIcon(item.id)}
-                  </div>
-
-                  {/* Scientific Metric Score */}
-                  <div className="flex items-center space-x-1">
-                    <span className="text-2xl font-mono font-bold text-gold-bright">{item.percentage}</span>
-                    <span className="text-xs font-mono text-gray-500">%</span>
                   </div>
                 </div>
 
@@ -111,27 +105,14 @@ export default function EconomicPerspective() {
                 </p>
               </div>
 
-              {/* Dynamic Animated Statistics Slider */}
-              <div className="space-y-4">
-                <div className="relative h-[4px] w-full bg-gray-800 rounded-full overflow-hidden">
-                  <motion.div
-                    className="absolute top-0 bottom-0 left-0 bg-gradient-to-r from-scarlet-600 to-gold-bright rounded-full shadow-[0_0_8px_#cf2230]"
-                    initial={{ width: 0 }}
-                    whileInView={{ width: `${item.percentage}%` }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 1.2, delay: 0.3 }}
-                  />
-                </div>
-
-                {/* Multi-layered detailed requirements lists inside card */}
-                <div className="space-y-2 mt-4 pt-4 border-t border-gold-bright/10">
-                  {item.details.map((detail, dIdx) => (
-                    <div key={dIdx} className="flex items-start space-x-2.5 text-xs text-gray-400">
-                      <CheckCircle2 className="w-3.5 h-3.5 text-gold-soft shrink-0 mt-0.5" />
-                      <span className="font-sans leading-normal">{detail}</span>
-                    </div>
-                  ))}
-                </div>
+              {/* Multi-layered detailed requirements lists inside card */}
+              <div className="space-y-2 mt-4 pt-4 border-t border-gold-bright/10">
+                {item.details.map((detail, dIdx) => (
+                  <div key={dIdx} className="flex items-start space-x-2.5 text-xs text-gray-400">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-gold-soft shrink-0 mt-0.5" />
+                    <span className="font-sans leading-normal">{detail}</span>
+                  </div>
+                ))}
               </div>
 
               {/* Glowing Corner Indicator when hovered */}

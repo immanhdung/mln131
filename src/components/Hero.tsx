@@ -76,7 +76,7 @@ export default function Hero({ onExplore, onSecondAction }: HeroProps) {
             transition={{ duration: 1.2, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
           >
             LIÊN MINH GIAI CẤP, TẦNG LỚP{" "}
-            <span className="block mt-2 text-gold-bright font-serif italic text-2xl sm:text-3xl md:text-4xl tracking-normal">
+            <span className="block mt-2 text-gold-bright font-sans text-xl sm:text-2xl md:text-3xl lg:text-4xl tracking-wide font-semibold">
               trong thời kỳ quá độ lên chủ nghĩa xã hội
             </span>
           </motion.h1>

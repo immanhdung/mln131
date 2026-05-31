@@ -189,8 +189,8 @@ export default function PoliticalPerspective() {
                 </div>
               </div>
 
-              {/* Quote text written inside italic Playfair Display font */}
-              <blockquote className="font-serif italic text-gray-200 text-sm sm:text-base leading-relaxed pl-4 border-l-2 border-l-scarlet-500 py-1 mb-4 relative z-10">
+              {/* Quote text written inside simple, highly legible font-sans */}
+              <blockquote className="font-sans text-gray-200 text-sm sm:text-base leading-relaxed pl-4 border-l-2 border-l-scarlet-500 py-1 mb-4 relative z-10 font-medium">
                 “{leninQuote.text}”
               </blockquote>
 
